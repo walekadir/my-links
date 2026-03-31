@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  font-family: sans-serif;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #dbeafe;
+  border: 2px solid #93c5fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 28px;
+  font-weight: 500;
+  color: #1d4ed8;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 4px;
+}
+
+.bio {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.location {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 1.5rem;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.link-btn {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #111;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer {
+  font-size: 11px;
+  color: #bbb;
+}
+/* Hover effect on buttons */
+.link-btn:hover {
+  background: #f0f4ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+/* Smooth transition on all buttons by default */
+.link-btn {
+  transition: all 0.2s ease;
+}
+
+/* Fade-in animation for the card */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeUp 0.5s ease forwards;
+}
+
+/* Mobile optimization */
+@media (max-width: 480px) {
+  body {
+    align-items: flex-start;
+    padding: 2rem 1rem;
+    background-color: white;
+  }
+
+  .card {
+    border-radius: 0;
+    box-shadow: none;
+    padding: 2rem 0;
+  }
+}
+.theme-btn {
+  background: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: all 0.2s ease;
+}
+
+.theme-btn:hover {
+  background: #f0f4ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+body.dark {
+  background-color: #111;
+}
+
+body.dark .card {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark .name {
+  color: white;
+}
+
+body.dark .bio,
+body.dark .location {
+  color: #aaa;
+}
+
+body.dark .link-btn {
+  background: #2a2a2a;
+  border-color: #333;
+  color: #eee;
+}
+
+body.dark .link-btn:hover {
+  background: #1d3a5f;
+  border-color: #378add;
+  color: #93c5fd;
+}
+
+body.dark .theme-btn {
+  border-color: #444;
+  color: #aaa;
+}
